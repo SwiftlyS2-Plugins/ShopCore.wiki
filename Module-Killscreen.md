@@ -17,12 +17,26 @@ The healthshot screen effect, for a second, on every kill you make. **Kind: equi
     },
     "Items": [
       {
-        "Id": "killscreen_hourly", "DisplayNameKey": "item.temporary.name", "Price": 1000, "SellPrice": 500,
-        "DurationSeconds": 3600, "Type": "Temporary", "Team": "Any", "Enabled": true, "CanBeSold": true
+        "Id": "killscreen_hourly",
+        "DisplayNameKey": "item.temporary.name",
+        "Price": 1000,
+        "SellPrice": 500,
+        "DurationSeconds": 3600,
+        "Type": "Temporary",
+        "Team": "Any",
+        "Enabled": true,
+        "CanBeSold": true
       },
       {
-        "Id": "killscreen_perm", "DisplayNameKey": "item.permanent.name", "Price": 5000, "SellPrice": 500,
-        "DurationSeconds": 0, "Type": "Permanent", "Team": "Any", "Enabled": true, "CanBeSold": true
+        "Id": "killscreen_perm",
+        "DisplayNameKey": "item.permanent.name",
+        "Price": 5000,
+        "SellPrice": 500,
+        "DurationSeconds": 0,
+        "Type": "Permanent",
+        "Team": "Any",
+        "Enabled": true,
+        "CanBeSold": true
       }
     ]
   }

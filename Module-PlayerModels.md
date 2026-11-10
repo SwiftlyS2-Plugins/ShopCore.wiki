@@ -29,14 +29,34 @@ Player models to buy and wear. **Kind: equipable.**
     },
     "Items": [
       {
-        "Id": "model_frogman_hourly", "DisplayName": "", "DisplayNameKey": "item.temporary.name", "ModelName": "Frogman",
-        "ModelPath": "agents/models/ctm_diver/ctm_diver_variantb.vmdl", "Price": 3500, "SellPrice": 1750, "DurationSeconds": 3600,
-        "Type": "Temporary", "Team": "Any", "Enabled": true, "CanBeSold": true, "RequiredPermission": ""
+        "Id": "model_frogman_hourly",
+        "DisplayName": "",
+        "DisplayNameKey": "item.temporary.name",
+        "ModelName": "Frogman",
+        "ModelPath": "agents/models/ctm_diver/ctm_diver_variantb.vmdl",
+        "Price": 3500,
+        "SellPrice": 1750,
+        "DurationSeconds": 3600,
+        "Type": "Temporary",
+        "Team": "Any",
+        "Enabled": true,
+        "CanBeSold": true,
+        "RequiredPermission": ""
       },
       {
-        "Id": "model_fbi_permanent", "DisplayName": "", "DisplayNameKey": "item.permanent.name", "ModelName": "FBI",
-        "ModelPath": "agents/models/ctm_fbi/ctm_fbi_varianta.vmdl", "Price": 9000, "SellPrice": 4500, "DurationSeconds": 0,
-        "Type": "Permanent", "Team": "Any", "Enabled": true, "CanBeSold": true, "RequiredPermission": ""
+        "Id": "model_fbi_permanent",
+        "DisplayName": "",
+        "DisplayNameKey": "item.permanent.name",
+        "ModelName": "FBI",
+        "ModelPath": "agents/models/ctm_fbi/ctm_fbi_varianta.vmdl",
+        "Price": 9000,
+        "SellPrice": 4500,
+        "DurationSeconds": 0,
+        "Type": "Permanent",
+        "Team": "Any",
+        "Enabled": true,
+        "CanBeSold": true,
+        "RequiredPermission": ""
       }
     ]
   }

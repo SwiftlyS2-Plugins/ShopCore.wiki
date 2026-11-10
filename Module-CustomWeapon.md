@@ -46,19 +46,45 @@ Console: `cw_debug`.
     },
     "Items": [
       {
-        "Id": "custom.ak47.gold", "DisplayName": "Golden AK-47", "Category": "Rifles", "Weapon": "weapon_ak47:ak47_gold_hy",
-        "BaseWeapon": "weapon_ak47", "VdataName": "ak47_gold_hy",
+        "Id": "custom.ak47.gold",
+        "DisplayName": "Golden AK-47",
+        "Category": "Rifles",
+        "Weapon": "weapon_ak47:ak47_gold_hy",
+        "BaseWeapon": "weapon_ak47",
+        "VdataName": "ak47_gold_hy",
         "PrecacheModel": "weapons/nozb1/gold_ak47/weapon_gold_ak47_ag2.vmdl",
-        "Price": 3500, "SellPrice": 1750, "DurationSeconds": 3600, "Type": "Temporary", "Team": "Any", "Enabled": true,
-        "CanBeSold": true, "AllowPreview": true, "IsEquipable": true, "GrantOnPurchase": true, "GrantOnRoundStart": true,
+        "Price": 3500,
+        "SellPrice": 1750,
+        "DurationSeconds": 3600,
+        "Type": "Temporary",
+        "Team": "Any",
+        "Enabled": true,
+        "CanBeSold": true,
+        "AllowPreview": true,
+        "IsEquipable": true,
+        "GrantOnPurchase": true,
+        "GrantOnRoundStart": true,
         "SelectWeaponOnEquip": true
       },
       {
-        "Id": "custom.butterfly.hiro", "DisplayName": "Butterfly Hiro", "Category": "Knifes", "Weapon": "",
-        "BaseWeapon": "weapon_knife_butterfly", "VdataName": "scripts/weapons/weapon_knife_butterfly.vdata",
+        "Id": "custom.butterfly.hiro",
+        "DisplayName": "Butterfly Hiro",
+        "Category": "Knifes",
+        "Weapon": "",
+        "BaseWeapon": "weapon_knife_butterfly",
+        "VdataName": "scripts/weapons/weapon_knife_butterfly.vdata",
         "PrecacheModel": "weapons/models/butterflu_knife_hiro/butterfly_knife_hiro_ag2.vmdl",
-        "Price": 2200, "SellPrice": 1100, "DurationSeconds": 3600, "Type": "Temporary", "Team": "Any", "Enabled": true,
-        "CanBeSold": true, "AllowPreview": true, "IsEquipable": true, "GrantOnPurchase": true, "GrantOnRoundStart": true,
+        "Price": 2200,
+        "SellPrice": 1100,
+        "DurationSeconds": 3600,
+        "Type": "Temporary",
+        "Team": "Any",
+        "Enabled": true,
+        "CanBeSold": true,
+        "AllowPreview": true,
+        "IsEquipable": true,
+        "GrantOnPurchase": true,
+        "GrantOnRoundStart": true,
         "SelectWeaponOnEquip": false
       }
     ]
@@ -102,7 +128,9 @@ An item needs `BaseWeapon` and a look: `VdataName`, `PrecacheModel`, or both, gi
 `Weapon` is `<class>:<look>` or `<class>|<look>`. A look ending in `.vmdl` is a model; anything else is a subclass.
 
 ```jsonc
-{ "Weapon": "weapon_awp|weapons/models/custom/awp_dragon.vmdl" }
+{
+  "Weapon": "weapon_awp|weapons/models/custom/awp_dragon.vmdl"
+}
 ```
 
 `BaseWeapon`, `VdataName` and `PrecacheModel` win over what `Weapon` says.

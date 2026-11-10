@@ -18,13 +18,29 @@ Healthshots: one at purchase, or one at every round start while the item is equi
     },
     "Items": [
       {
-        "Id": "healthshot_instant", "DisplayName": "Healthshot (Instant)", "DisplayNameKey": "item.instant.name", "Price": 150,
-        "SellPrice": null, "DurationSeconds": 0, "Type": "Consumable", "Team": "Any", "Enabled": true, "CanBeSold": false,
+        "Id": "healthshot_instant",
+        "DisplayName": "Healthshot (Instant)",
+        "DisplayNameKey": "item.instant.name",
+        "Price": 150,
+        "SellPrice": null,
+        "DurationSeconds": 0,
+        "Type": "Consumable",
+        "Team": "Any",
+        "Enabled": true,
+        "CanBeSold": false,
         "GrantMode": "OnPurchase"
       },
       {
-        "Id": "healthshot_hourly", "DisplayName": "Healthshot (1 Hour)", "DisplayNameKey": "item.hourly.name", "Price": 800,
-        "SellPrice": 400, "DurationSeconds": 3600, "Type": "Temporary", "Team": "Any", "Enabled": true, "CanBeSold": true,
+        "Id": "healthshot_hourly",
+        "DisplayName": "Healthshot (1 Hour)",
+        "DisplayNameKey": "item.hourly.name",
+        "Price": 800,
+        "SellPrice": 400,
+        "DurationSeconds": 3600,
+        "Type": "Temporary",
+        "Team": "Any",
+        "Enabled": true,
+        "CanBeSold": true,
         "GrantMode": "RoundStartIfEquipped"
       }
     ]

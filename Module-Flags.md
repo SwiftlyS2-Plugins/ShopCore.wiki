@@ -27,9 +27,18 @@ Items that give the player a permission while equipped — `swiftly.slot` in the
     },
     "Items": [
       {
-        "Id": "flag_slot_hourly", "DisplayName": "", "DisplayNameKey": "item.slot.name", "GrantedPermission": "swiftly.slot",
-        "RequiredPermission": "", "Price": 2500, "SellPrice": 1250, "DurationSeconds": 3600, "Type": "Temporary", "Team": "Any",
-        "Enabled": true, "CanBeSold": true
+        "Id": "flag_slot_hourly",
+        "DisplayName": "",
+        "DisplayNameKey": "item.slot.name",
+        "GrantedPermission": "swiftly.slot",
+        "RequiredPermission": "",
+        "Price": 2500,
+        "SellPrice": 1250,
+        "DurationSeconds": 3600,
+        "Type": "Temporary",
+        "Team": "Any",
+        "Enabled": true,
+        "CanBeSold": true
       }
     ]
   }

@@ -40,14 +40,32 @@ Buying an item gives the player its `Group` in VIPCore for `ShopDurationHours`, 
     },
     "Items": [
       {
-        "Id": "vip.bronze.7d", "DisplayName": "Bronze VIP (7 days)", "Group": "Bronze", "Price": 7500, "SellPrice": null,
-        "ShopDurationHours": 168, "GrantBehavior": 0, "BlockWhenHasEqualOrHigherGroup": true, "Enabled": true,
-        "CanBeSold": false, "AllowPreview": false, "IsEquipable": false
+        "Id": "vip.bronze.7d",
+        "DisplayName": "Bronze VIP (7 days)",
+        "Group": "Bronze",
+        "Price": 7500,
+        "SellPrice": null,
+        "ShopDurationHours": 168,
+        "GrantBehavior": 0,
+        "BlockWhenHasEqualOrHigherGroup": true,
+        "Enabled": true,
+        "CanBeSold": false,
+        "AllowPreview": false,
+        "IsEquipable": false
       },
       {
-        "Id": "vip.bronze.session", "DisplayName": "Bronze VIP (session)", "Group": "Bronze", "Price": 1200, "SellPrice": null,
-        "ShopDurationHours": 6, "GrantBehavior": 1, "BlockWhenHasEqualOrHigherGroup": true, "Enabled": true,
-        "CanBeSold": false, "AllowPreview": false, "IsEquipable": false
+        "Id": "vip.bronze.session",
+        "DisplayName": "Bronze VIP (session)",
+        "Group": "Bronze",
+        "Price": 1200,
+        "SellPrice": null,
+        "ShopDurationHours": 6,
+        "GrantBehavior": 1,
+        "BlockWhenHasEqualOrHigherGroup": true,
+        "Enabled": true,
+        "CanBeSold": false,
+        "AllowPreview": false,
+        "IsEquipable": false
       }
     ]
   }

@@ -33,22 +33,61 @@ Hold **E** while falling to glide down. **Kind: equipable.**
     },
     "Items": [
       {
-        "Id": "parachute_basic_hourly", "DisplayName": "", "DisplayNameKey": "item.basic.name", "Price": 500, "SellPrice": 250,
-        "DurationSeconds": 3600, "Type": "Temporary", "Team": "Any", "Enabled": true, "CanBeSold": true,
-        "FallSpeed": 85, "FallDecrease": 15, "Linear": true, "GravityScale": 0.1, "Model": "",
-        "DisableWhenCarryingHostage": null, "RequiredPermission": ""
+        "Id": "parachute_basic_hourly",
+        "DisplayName": "",
+        "DisplayNameKey": "item.basic.name",
+        "Price": 500,
+        "SellPrice": 250,
+        "DurationSeconds": 3600,
+        "Type": "Temporary",
+        "Team": "Any",
+        "Enabled": true,
+        "CanBeSold": true,
+        "FallSpeed": 85,
+        "FallDecrease": 15,
+        "Linear": true,
+        "GravityScale": 0.1,
+        "Model": "",
+        "DisableWhenCarryingHostage": null,
+        "RequiredPermission": ""
       },
       {
-        "Id": "parachute_premium_weekly", "DisplayName": "", "DisplayNameKey": "item.premium.name", "Price": 1500, "SellPrice": 750,
-        "DurationSeconds": 604800, "Type": "Temporary", "Team": "Any", "Enabled": true, "CanBeSold": true,
-        "FallSpeed": 50, "FallDecrease": 10, "Linear": true, "GravityScale": 0.1, "Model": "",
-        "DisableWhenCarryingHostage": null, "RequiredPermission": ""
+        "Id": "parachute_premium_weekly",
+        "DisplayName": "",
+        "DisplayNameKey": "item.premium.name",
+        "Price": 1500,
+        "SellPrice": 750,
+        "DurationSeconds": 604800,
+        "Type": "Temporary",
+        "Team": "Any",
+        "Enabled": true,
+        "CanBeSold": true,
+        "FallSpeed": 50,
+        "FallDecrease": 10,
+        "Linear": true,
+        "GravityScale": 0.1,
+        "Model": "",
+        "DisableWhenCarryingHostage": null,
+        "RequiredPermission": ""
       },
       {
-        "Id": "parachute_permanent", "DisplayName": "", "DisplayNameKey": "item.permanent.name", "Price": 8000, "SellPrice": 4000,
-        "DurationSeconds": 0, "Type": "Permanent", "Team": "Any", "Enabled": true, "CanBeSold": true,
-        "FallSpeed": 40, "FallDecrease": 5, "Linear": true, "GravityScale": 0.1, "Model": "",
-        "DisableWhenCarryingHostage": null, "RequiredPermission": ""
+        "Id": "parachute_permanent",
+        "DisplayName": "",
+        "DisplayNameKey": "item.permanent.name",
+        "Price": 8000,
+        "SellPrice": 4000,
+        "DurationSeconds": 0,
+        "Type": "Permanent",
+        "Team": "Any",
+        "Enabled": true,
+        "CanBeSold": true,
+        "FallSpeed": 40,
+        "FallDecrease": 5,
+        "Linear": true,
+        "GravityScale": 0.1,
+        "Model": "",
+        "DisableWhenCarryingHostage": null,
+        "RequiredPermission": ""
       }
     ]
   }

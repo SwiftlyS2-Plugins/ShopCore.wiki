@@ -17,9 +17,18 @@ A sound each time you hit a player, heard by you alone. **Kind: equipable.**
     },
     "Items": [
       {
-        "Id": "hitsound_bell_hourly", "DisplayName": "", "DisplayNameKey": "item.bell.name",
-        "SoundPath": "sounds/training/bell_normal.vsnd_c", "Price": 1200, "SellPrice": 600, "DurationSeconds": 3600,
-        "Type": "Temporary", "Team": "Any", "Enabled": true, "CanBeSold": true, "RequiredPermission": ""
+        "Id": "hitsound_bell_hourly",
+        "DisplayName": "",
+        "DisplayNameKey": "item.bell.name",
+        "SoundPath": "sounds/training/bell_normal.vsnd_c",
+        "Price": 1200,
+        "SellPrice": 600,
+        "DurationSeconds": 3600,
+        "Type": "Temporary",
+        "Team": "Any",
+        "Enabled": true,
+        "CanBeSold": true,
+        "RequiredPermission": ""
       }
     ]
   }

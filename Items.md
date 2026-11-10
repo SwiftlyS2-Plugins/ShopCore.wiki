@@ -130,8 +130,17 @@ A black smoke for a day: add this to `Items` in Shop_SmokeColor's `smokecolor_co
 
 ```jsonc
 {
-  "Id": "black_smoke_daily", "DisplayNameKey": "item.temporary.name", "Price": 900, "SellPrice": null, "DurationSeconds": 86400,
-  "Type": "Temporary", "Team": "Any", "Enabled": true, "CanBeSold": true, "ColorName": "Black", "Color": [ 20, 20, 20 ]
+  "Id": "black_smoke_daily",
+  "DisplayNameKey": "item.temporary.name",
+  "Price": 900,
+  "SellPrice": null,
+  "DurationSeconds": 86400,
+  "Type": "Temporary",
+  "Team": "Any",
+  "Enabled": true,
+  "CanBeSold": true,
+  "ColorName": "Black",
+  "Color": [ 20, 20, 20 ]
 }
 ```
 

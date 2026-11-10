@@ -17,13 +17,31 @@ Auto-bunnyhop while the item is equipped and you are alive, with an optional spe
     },
     "Items": [
       {
-        "Id": "bhop_fullspeed_hourly", "DisplayName": "", "DisplayNameKey": "item.fullspeed.name", "Price": 2500, "SellPrice": 1250,
-        "DurationSeconds": 3600, "MaxSpeed": 0, "Type": "Temporary", "Team": "Any", "Enabled": true, "CanBeSold": true,
+        "Id": "bhop_fullspeed_hourly",
+        "DisplayName": "",
+        "DisplayNameKey": "item.fullspeed.name",
+        "Price": 2500,
+        "SellPrice": 1250,
+        "DurationSeconds": 3600,
+        "MaxSpeed": 0,
+        "Type": "Temporary",
+        "Team": "Any",
+        "Enabled": true,
+        "CanBeSold": true,
         "RequiredPermission": ""
       },
       {
-        "Id": "bhop_limited_350_hourly", "DisplayName": "", "DisplayNameKey": "item.limited350.name", "Price": 2000, "SellPrice": 1000,
-        "DurationSeconds": 3600, "MaxSpeed": 350, "Type": "Temporary", "Team": "Any", "Enabled": true, "CanBeSold": true,
+        "Id": "bhop_limited_350_hourly",
+        "DisplayName": "",
+        "DisplayNameKey": "item.limited350.name",
+        "Price": 2000,
+        "SellPrice": 1000,
+        "DurationSeconds": 3600,
+        "MaxSpeed": 350,
+        "Type": "Temporary",
+        "Team": "Any",
+        "Enabled": true,
+        "CanBeSold": true,
         "RequiredPermission": ""
       }
     ]

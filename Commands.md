@@ -64,7 +64,13 @@ Shop_Coinflip's names and permission are in its own file. The other modules have
 `Commands` in `shopcore.jsonc`. Apply with `!shopcorereload`.
 
 ```jsonc
-{ "Main": { "Commands": { "OpenShopMenu": [ "shop", "store", "market" ] } } }
+{
+  "Main": {
+    "Commands": {
+      "OpenShopMenu": [ "shop", "store", "market" ]
+    }
+  }
+}
 ```
 
 Adds `!market` and keeps `!shop` and `!store`.

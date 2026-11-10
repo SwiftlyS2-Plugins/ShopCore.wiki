@@ -57,7 +57,17 @@ By default the ledger is kept in memory: the newest `Ledger.MaxInMemoryEntries`,
 - A connection that fails, or `mysql` with no connection to use, falls back to memory with a warning.
 
 ```jsonc
-{ "Main": { "Ledger": { "Persistence": { "Enabled": true, "Provider": "mysql", "ConnectionName": "shop" } } } }
+{
+  "Main": {
+    "Ledger": {
+      "Persistence": {
+        "Enabled": true,
+        "Provider": "mysql",
+        "ConnectionName": "shop"
+      }
+    }
+  }
+}
 ```
 
 Writes the ledger to the `shop` connection in `configs/database.jsonc`, which must be MySQL or MariaDB. Apply with `!shopcorereload`.
