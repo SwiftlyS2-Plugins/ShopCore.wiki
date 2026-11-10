@@ -52,8 +52,8 @@ These also run from the server console.
 
 | Command | Aliases | Permission | Description | Module |
 |---------|---------|------------|-------------|--------|
-| `!coinflip <amount>` | — | None | Bet credits on a coin toss | [Shop_Coinflip](Module-Coinflip) |
-| `!cw_debug` | — | None | Log the module's items and every live player's weapons to the server console | [Shop_CustomWeapon](Module-CustomWeapon) |
+| `!coinflip <amount>` | `!cf` | None | Bet credits on a coin toss | [Shop_Coinflip](Module-Coinflip) |
+| `!cw_debug` | — | `shopcore.admin.debug` | Log the module's items and every live player's weapons to the server console | [Shop_CustomWeapon](Module-CustomWeapon) |
 
 Shop_Coinflip's names and permission are in its own file. The other modules have no commands.
 
@@ -73,7 +73,8 @@ Adds `!market` and keeps `!shop` and `!store`.
 |----|----|
 | Rename | Change the name in its list |
 | Add an alias | Add a name to the list. Every name works the same |
-| Remove | Not possible — an empty list restores the defaults. Rename it to something nobody types |
+| Remove an alias | Delete it from the list |
+| Remove a command | Not possible — an empty list restores the defaults. Rename it to something nobody types |
 | Change the admin permission | Set `Admin.Permission`. Every admin command shares it |
 
 A name another plugin already registered is skipped, with a warning: `Cannot register command '<name>' because it is already registered.`

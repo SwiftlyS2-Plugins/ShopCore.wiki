@@ -24,8 +24,6 @@ Modules are separate plugins that add items, or other ways to earn and spend cre
 | [Shop_Tracers](Module-Tracers) | equipable | A beam to every bullet impact |
 | [Shop_VIP](Module-VIP) | one-time | VIPCore groups |
 
-Shop_CustomWeapon and Shop_VIP are not in `Modules.zip`; build them from source — [Building](Building).
-
 ---
 
 ## Kinds
@@ -53,7 +51,7 @@ Each module's file is in `addons/swiftlys2/configs/plugins/ShopCore/modules/`, c
 | Module | File | Commands |
 |--------|------|----------|
 | Shop_Bhop | `bhop_config.jsonc` | — |
-| Shop_Coinflip | `coinflip_config.jsonc` | `!coinflip` |
+| Shop_Coinflip | `coinflip_config.jsonc` | `!coinflip`, `!cf` |
 | Shop_CustomWeapon | `customweapon_items.jsonc` | `!cw_debug` |
 | Shop_DecoyTeleport | `decoy_teleport_config.jsonc` | — |
 | Shop_Flags | `flags_config.jsonc` | — |
@@ -62,12 +60,12 @@ Each module's file is in `addons/swiftlys2/configs/plugins/ShopCore/modules/`, c
 | Shop_Killscreen | `killscreen_config.jsonc` | — |
 | Shop_Parachute | `parachute_config.jsonc` | — |
 | Shop_PlayerColor | `playercolor_config.jsonc` | — |
-| Shop_PlayerModels | `addons/swiftlys2/configs/plugins/Shop_PlayerModels/config.jsonc` | — |
+| Shop_PlayerModels | `playermodels_config.jsonc` | — |
 | Shop_Rewards | `rewards_config.jsonc` | — |
 | Shop_SmokeColor | `smokecolor_config.jsonc` | — |
 | Shop_Tracers | `tracers_config.jsonc` | — |
 | Shop_VIP | `vip_items.jsonc` | — |
 
-`!reloadmodulesconfig` reloads every module that reads its file through ShopCore — all but Shop_PlayerModels, which needs `sw plugins reload Shop_PlayerModels` in the server console, or a restart. The fields every item module shares: [Items](Items#item-fields).
+`!reloadmodulesconfig` reloads every module that reads its file through ShopCore, which the official ones all do. A file that can't be read — invalid JSON, or a value of the wrong type — is never overwritten: its module runs on its defaults, and logs `Module config '<path>' could not be read.`, until the file is fixed and reloaded. The fields every item module shares: [Items](Items#item-fields).
 
 Writing your own module: [API Integration](API-Integration).

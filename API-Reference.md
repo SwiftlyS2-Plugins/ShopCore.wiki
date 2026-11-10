@@ -171,13 +171,14 @@ Amounts must be whole numbers above `0` and no larger than `int.MaxValue`; anyth
 | Member | Description |
 |--------|-------------|
 | `T LoadModuleConfig<T>(string modulePluginId, string fileName = "items_config.jsonc", string sectionName = "Main")` | Reads `configs/plugins/ShopCore/modules/<fileName>`, writing it from `new T()` first if it is missing |
-| `bool SaveModuleConfig<T>(string modulePluginId, T config, string fileName = "items_config.jsonc", string sectionName = "Main", bool overwrite = true)` | Writes the file as indented JSON |
+| `bool SaveModuleConfig<T>(string modulePluginId, T config, string fileName = "items_config.jsonc", string sectionName = "Main", bool overwrite = true)` | Writes the file as indented JSON. False, writing nothing, over a file the last load couldn't read |
 
 | Rule | Why |
 |------|-----|
 | Only the file name is kept: folders are dropped, and a rooted path or `..` is refused | Every module shares one folder — name the file after your module |
 | Two modules with one file name share the file, with a warning | They overwrite each other's settings |
-| A missing or invalid file gives `new T()`, an empty list included | Check for that, and write your defaults with `SaveModuleConfig` |
+| A missing or unreadable file gives `new T()`, an empty list included | Check for that, and write your defaults with `SaveModuleConfig` |
+| A list your class fills in its initializer is added to, not replaced | Start lists empty, and fill an empty one with your defaults after loading |
 | `LoadModuleConfig` records `modulePluginId` | `!reloadmodulesconfig` reloads only plugins that called it — pass your plugin's `Id` |
 | A `sectionName` of `""` reads and writes the root object | |
 

@@ -65,10 +65,10 @@ Module problems are on each module's page. ShopCore logs warnings and errors to 
 | `ShopCore API is not available` at startup | ShopCore isn't loaded, or is too old to publish `ShopCore.API.v2` | Install or update ShopCore, and fix its own startup errors first |
 | `Skipping item '<id>' because …` | The item breaks the rule the message names | Fix the item |
 | `Failed to register <kind> item '<id>'.` | Another module already has that id | Rename one of them |
-| Item edits were lost, and the defaults are back | The file had a JSON error — `Failed loading module config.` in the log — or `Items` was empty | Fix the JSON and re-enter the items. Keep a copy before editing |
-| Module file edits are ignored | Not reloaded | Run `!reloadmodulesconfig`. Shop_PlayerModels needs `sw plugins reload Shop_PlayerModels` |
+| `Module config '<path>' could not be read. '<module>' runs on its defaults, and the file is not overwritten. Fix it, then run !reloadmodulesconfig.` | The file isn't valid JSON, or a value has the wrong type; the lines after it say where | Fix it, then run `!reloadmodulesconfig` |
+| An item module's defaults are back | Its `Items` list was empty | Re-enter the items |
+| Module file edits are ignored | Not reloaded | Run `!reloadmodulesconfig` |
 | `Module config file name collision detected for '<file>'` | Two modules use one file name | Give one of them another name; for a third-party module, ask its author |
-| Shop_CustomWeapon or Shop_VIP isn't in `Modules.zip` | They aren't part of the release | Build them — [Building](Building) |
 
 ---
 

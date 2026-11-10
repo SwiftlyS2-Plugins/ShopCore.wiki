@@ -39,17 +39,10 @@ A module:
 dotnet build Modules/Shop_Healthshot/Shop_Healthshot.csproj -c Release
 ```
 
-Shop_CustomWeapon and Shop_VIP build differently — publish them:
-
-```bash
-dotnet publish Modules/Shop_VIP/Shop_VIP.csproj -c Release
-```
-
 | Project | Ready-to-copy output |
 |---------|----------------------|
 | Core | `build/plugins/ShopCore/`, with `resources/exports/ShopCore.Contract.dll` |
-| Any other module | `build/plugins/<module>/` |
-| Shop_CustomWeapon, Shop_VIP | `Modules/<module>/build/<module>.zip`, holding the `<module>/` folder |
+| A module | `build/plugins/<module>/` |
 
 Copy the folders into `addons/swiftlys2/plugins/`.
 
@@ -74,4 +67,4 @@ Modules/
 
 ## Releases
 
-[`release.yml`](https://github.com/SwiftlyS2-Plugins/ShopCore/blob/main/.github/workflows/release.yml) builds a release from a pushed `v<version>` tag, which must match `Version` in `ShopCore/src/ShopCore.cs`. It publishes `ShopCore v<version>.zip` and `Modules.zip`, which holds only the modules that build into `build/plugins/`.
+[`release.yml`](https://github.com/SwiftlyS2-Plugins/ShopCore/blob/main/.github/workflows/release.yml) builds a release from a pushed `v<version>` tag, which must match `Version` in `ShopCore/src/ShopCore.cs`. It publishes `ShopCore v<version>.zip` and `Modules.zip`, which holds every module.

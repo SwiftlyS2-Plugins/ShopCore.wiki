@@ -6,7 +6,6 @@ Custom weapon skins and models, and custom knives. **Kind: equipable** — or on
 
 ## Setup
 
-- Shop_CustomWeapon is not in `Modules.zip` — [Building](Building).
 - The default items point at custom models and subclasses a stock server doesn't have. Replace them with your own.
 - Models must reach players' games, such as in a Workshop addon. They are precached when a map loads, so a new one shows after the next map change.
 - `resources/templates/template.jsonc`, in the module's folder, holds a long list of ready-made items to copy from.
@@ -17,7 +16,7 @@ Custom weapon skins and models, and custom knives. **Kind: equipable** — or on
 
 | Command | Aliases | Permission | Description |
 |---------|---------|------------|-------------|
-| `!cw_debug` | — | None | Log the module's items and every live player's weapons to the server console |
+| `!cw_debug` | — | `shopcore.admin.debug` | Log the module's items and every live player's weapons to the server console |
 
 Console: `cw_debug`.
 
@@ -26,6 +25,7 @@ Console: `cw_debug`.
 ## Weapons
 
 - Equipping gives you the base weapon, or rebuilds the one you carry, with the item's look. `SelectWeaponOnEquip` switches to it.
+- Buying equips the item. With `GrantOnPurchase` off, it waits for your next spawn instead of applying at once.
 - At spawn, on joining a team and on joining the server, each equipped item is reapplied to the weapons you carry; at round start, only items with `GrantOnRoundStart`. Buying the base weapon from the buy menu applies it too.
 - A knife item replaces your knife. Unequipping, selling or expiry restores the default knife — `weapon_knife_t` for T, `weapon_knife` for CT — and a weapon its plain look.
 - One item per base weapon can be equipped, and one knife.
@@ -93,7 +93,7 @@ An item needs `BaseWeapon` and a look: `VdataName`, `PrecacheModel`, or both, gi
 | `CanBeSold` | `true` | `false` hides **Sell** |
 | `AllowPreview` | `true` | Show **Preview item** |
 | `IsEquipable` | `true` | `false` = a one-time purchase, applied at once |
-| `GrantOnPurchase` | `true` | No effect |
+| `GrantOnPurchase` | `true` | Apply at purchase. `false` = from the next spawn. A one-time item always applies at purchase |
 | `GrantOnRoundStart` | `true` | Reapply at round start |
 | `SelectWeaponOnEquip` | `true` | Switch to the weapon when equipping gives it |
 
@@ -130,3 +130,4 @@ An item's `Category` is added under `Settings.Category`: `Rifles` gives `Weapons
 | A model is missing or shows as an error | Not precached until the next map, or players lack its files | Change map, and get the model to players |
 | An item can't be bought: "has an invalid amount for this economy" | `Price` is `0` or negative | Give it a price |
 | `!cw_debug` shows nothing in chat | It writes to the server console | Expected |
+| A player can't run `!cw_debug` | They lack `shopcore.admin.debug` | Grant it, or run `cw_debug` from the server console |

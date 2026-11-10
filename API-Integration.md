@@ -74,6 +74,8 @@ The file goes in ShopCore's `modules/` folder, beside every other module's items
 - Pass your plugin's `Id` first: `!reloadmodulesconfig` reloads the plugins that loaded a config this way.
 - Name the file after your module. Only the file name is kept, and every module shares the folder.
 - A missing file is written from `new MyModuleConfig()`, with its list empty, before it is read — so write your defaults when the list comes back empty.
+- A file the operator broke also comes back as `new MyModuleConfig()`. `SaveModuleConfig` then refuses to replace it, so your defaults run from memory until the file is fixed.
+- Start every list in your config class empty. Values from the file are added to whatever the class puts there, so a default in the initializer could never be removed.
 - Load it in `RegisterItemsAndHandlers`, not once in `Load`, so a reload picks up edits.
 
 ---

@@ -8,9 +8,9 @@
 
 | Command | Aliases | Permission | Description |
 |---------|---------|------------|-------------|
-| `!coinflip <amount>` | — | None | Bet `<amount>` credits |
+| `!coinflip <amount>` | `!cf` | None | Bet `<amount>` credits |
 
-Names and permission come from `Commands` and `CommandPermission` below. Console: `sw_coinflip`, or `coinflip` with `RegisterAsRawCommands` on.
+Names and permission come from `Commands` and `CommandPermission` below. Console: `sw_coinflip` and `sw_cf`, or `coinflip` and `cf` with `RegisterAsRawCommands` on.
 
 ---
 
@@ -39,7 +39,7 @@ Names and permission come from `Commands` and `CommandPermission` below. Console
 |---------|---------|-------------|
 | `UseCorePrefix` | `true` | Chat prefix from ShopCore's translations. `false` = this module's own |
 | `Enabled` | `true` | `false` answers every bet with `Coinflip is currently disabled.` |
-| `Commands` | `[]` | Command names. `[]` = `["coinflip"]` |
+| `Commands` | `[]` | Command names. `[]` = `["coinflip", "cf"]` |
 | `RegisterAsRawCommands` | `false` | Console names without `sw_` |
 | `CommandPermission` | `""` | Permission to bet. `""` = everyone |
 | `MinimumBet` | `10` | Smallest bet. At least `1` |
@@ -64,7 +64,6 @@ Both the bet and the payout are recorded in the [ledger](Storage#ledger).
 
 | Problem | Cause | Solution |
 |---------|-------|----------|
-| `!cf` does nothing | `Commands` `[]` means `coinflip` alone | Add `"cf"` to `Commands` |
 | "Coinflip is currently disabled." | `Enabled` is `false` | Set it `true` |
 | "Invalid bet. Allowed range: <min>-<max>." | The amount isn't a whole number | Bet a whole number |
 | "Please wait <n>s before betting again." | `BetCooldownSeconds` | Expected |

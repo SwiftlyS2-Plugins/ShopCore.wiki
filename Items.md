@@ -3,7 +3,7 @@
 Modules add the items; ShopCore sells them. Each module keeps its items in its own file in `addons/swiftlys2/configs/plugins/ShopCore/modules/` — [Modules](Modules#configuration).
 
 - Edits apply on `!reloadmodulesconfig`.
-- The first start writes the module's default items. At a later load, an empty `Items` list — or a file that isn't valid JSON — is overwritten with them.
+- The first start writes the module's default items. At a later load, an empty `Items` list is overwritten with them; a file that can't be read is not — [Modules](Modules#configuration).
 - An item that fails a check is skipped with a warning naming it: `Skipping item '<id>' because …`.
 - Item ids are shared by every module. An id that is already taken is not registered.
 

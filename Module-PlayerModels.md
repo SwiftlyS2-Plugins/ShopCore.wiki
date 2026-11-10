@@ -4,36 +4,6 @@ Player models to buy and wear. **Kind: equipable.**
 
 ---
 
-## Setup
-
-Unlike the other modules, Shop_PlayerModels keeps its file in its own folder: `addons/swiftlys2/configs/plugins/Shop_PlayerModels/config.jsonc`.
-
-- The file starts with no items. Until you add some, the module sells two built-in models and logs `PlayerModels config has no items. Using in-memory defaults.` at every load.
-- `!reloadmodulesconfig` doesn't reach it. Apply edits with `sw plugins reload Shop_PlayerModels` in the server console, or a restart.
-
-To start from the built-in two, replace `"Items": []` with:
-
-```jsonc
-{
-  "Main": {
-    "Items": [
-      {
-        "Id": "model_frogman_hourly", "ModelName": "Frogman", "DisplayNameKey": "item.temporary.name",
-        "ModelPath": "agents/models/ctm_diver/ctm_diver_variantb.vmdl", "Price": 3500, "SellPrice": 1750, "DurationSeconds": 3600,
-        "Type": "Temporary", "Team": "Any", "Enabled": true, "CanBeSold": true
-      },
-      {
-        "Id": "model_fbi_permanent", "ModelName": "FBI", "DisplayNameKey": "item.permanent.name",
-        "ModelPath": "agents/models/ctm_fbi/ctm_fbi_varianta.vmdl", "Price": 9000, "SellPrice": 4500, "DurationSeconds": 0,
-        "Type": "Permanent", "Team": "Any", "Enabled": true, "CanBeSold": true
-      }
-    ]
-  }
-}
-```
-
----
-
 ## Models
 
 - The equipped model is put on at every spawn.
@@ -45,7 +15,7 @@ To start from the built-in two, replace `"Items": []` with:
 
 ## Configuration
 
-`addons/swiftlys2/configs/plugins/Shop_PlayerModels/config.jsonc`
+`addons/swiftlys2/configs/plugins/ShopCore/modules/playermodels_config.jsonc`. An older `configs/plugins/Shop_PlayerModels/config.jsonc` is moved into it on the first start and renamed `config.jsonc.migrated`.
 
 ```jsonc
 {
@@ -57,7 +27,18 @@ To start from the built-in two, replace `"Items": []` with:
       "DefaultCtModel": "agents/models/ctm_sas/ctm_sas.vmdl",
       "RotatePreviewModel": true
     },
-    "Items": []
+    "Items": [
+      {
+        "Id": "model_frogman_hourly", "DisplayName": "", "DisplayNameKey": "item.temporary.name", "ModelName": "Frogman",
+        "ModelPath": "agents/models/ctm_diver/ctm_diver_variantb.vmdl", "Price": 3500, "SellPrice": 1750, "DurationSeconds": 3600,
+        "Type": "Temporary", "Team": "Any", "Enabled": true, "CanBeSold": true, "RequiredPermission": ""
+      },
+      {
+        "Id": "model_fbi_permanent", "DisplayName": "", "DisplayNameKey": "item.permanent.name", "ModelName": "FBI",
+        "ModelPath": "agents/models/ctm_fbi/ctm_fbi_varianta.vmdl", "Price": 9000, "SellPrice": 4500, "DurationSeconds": 0,
+        "Type": "Permanent", "Team": "Any", "Enabled": true, "CanBeSold": true, "RequiredPermission": ""
+      }
+    ]
   }
 }
 ```
@@ -86,7 +67,6 @@ Every common field — [Items](Items#item-fields). `Consumable` is refused. A `D
 | Problem | Cause | Solution |
 |---------|-------|----------|
 | Players without a model all wear Phoenix or SAS | `DefaultTModel` and `DefaultCtModel` apply at every spawn | Set them to the models everyone should wear, or remove Shop_PlayerModels |
-| `PlayerModels config has no items. Using in-memory defaults.` at every start | `Items` is empty | Add items — [Setup](#setup) |
-| File edits do nothing | `!reloadmodulesconfig` doesn't reload this module | `sw plugins reload Shop_PlayerModels`, or restart |
 | A new model is invisible or shows as an error | Not precached until the next map, or players lack its files | Change map, and get custom models to players |
 | "Skipping item '<id>' because ModelPath is empty." | No `ModelPath` | Set one |
+| "Could not move the Shop_PlayerModels config from '<path>'. Copy its items into configs/plugins/ShopCore/modules/playermodels_config.jsonc, then delete it." | The old file isn't valid JSON | Copy its items over by hand, then delete the old file |
