@@ -78,4 +78,4 @@ The scroll and close sounds are set in the same file, under `MenuSounds`. `Menus
 
 ## For module and renderer authors
 
-Every item row and item page carries its `ShopItemDefinition` as its `Tag`, so a custom renderer can draw it — [API Reference](API-Reference#menus).
+Every item row and item page carries its `ShopItemDefinition` as its `Tag`, and every category and subcategory row the `ShopItemDefinition[]` it opens, so a custom renderer can draw them — [API Reference](API-Reference#menus).

@@ -34,7 +34,7 @@ These also run from the server console.
 
 | Target | Example |
 |--------|---------|
-| Name, or part of one | `!givecredits pauli 500` |
+| Name, or part of one | `!givecredits kestrel 500` |
 | SteamID64 | `!givecredits 76561198000000000 500` |
 | Slot number, from the console | `givecredits 3 500` |
 | `#` and a userid, in chat | `!givecredits #3 500` |

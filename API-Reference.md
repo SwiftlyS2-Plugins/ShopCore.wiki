@@ -214,4 +214,4 @@ With [persistence](Storage#ledger) on, both reads query the database and wait fo
 
 ## Menus
 
-Every item row in **Buy** and **Inventory**, and every item page, carries the item's `ShopItemDefinition` as its `Tag`, so a custom renderer can draw it. ShopCore's menu ids start with `shopcore.` — [Menus](Menus#keys).
+Every item row in **Buy** and **Inventory**, and every item page, carries the item's `ShopItemDefinition` as its `Tag`, so a custom renderer can draw it. A category or subcategory row carries the items it opens as a `ShopItemDefinition[]`: in **Buy** those the player can see, in **Inventory** those they own. Requires ShopCore 1.2.0+. ShopCore's menu ids start with `shopcore.` — [Menus](Menus#keys).
