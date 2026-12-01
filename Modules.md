@@ -39,7 +39,7 @@ Modules are separate plugins that add items, or other ways to earn and spend cre
 | Any modules together | Yes — each keeps to its own items |
 | Two modules with an item of the same `Id` | **No** — the second item is not registered, with a warning |
 | Shop_Bhop on a server where everyone has bhop | **No** — Shop_Bhop turns `sv_enablebunnyhopping` and `sv_autobunnyhopping` off whenever nobody has bhop equipped |
-| Shop_PlayerModels with another plugin that sets player models or agents | **No** — every spawn without a model equipped gets the team's default model |
+| Shop_PlayerModels with another plugin that sets player models or agents | Yes — an equipped model replaces the other plugin's agent at spawn. Unequipping, selling or expiry of a model for the player's current team puts the team's default model on until the next spawn |
 | Shop_PlayerColor with another plugin that colours players | **No** — every spawn without a colour equipped resets the player to white |
 
 ---

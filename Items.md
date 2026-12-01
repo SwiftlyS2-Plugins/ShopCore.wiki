@@ -120,7 +120,7 @@ Each module puts its items in `Settings.Category`. `Category/Subcategory`, or `C
 
 ## Teams
 
-With `Team` `T` or `CT`, only that team sees the item in **Buy** and can buy it; spectators see `Any` items only. An owned item keeps working after a team change.
+With `Team` `T` or `CT`, only that team sees the item in **Buy** and can buy it; spectators see `Any` items only. An owned item keeps working after a team change, except a [Shop_PlayerModels](Module-PlayerModels) model, which applies only while the player is on its `Team`.
 
 ---
 
